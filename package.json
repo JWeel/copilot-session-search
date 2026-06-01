@@ -3,7 +3,12 @@
   "displayName": "Copilot Session Search",
   "description": "Search through all GitHub Copilot Chat sessions for a given term",
   "version": "0.1.0",
-  "publisher": "local",
+  "publisher": "jweel",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JWeel/copilot-session-search"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
